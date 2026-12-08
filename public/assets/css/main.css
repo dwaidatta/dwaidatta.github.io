@@ -24,7 +24,7 @@ main { width: 100%; max-width: 32rem; text-align: center; }
 
 section {
   padding: 1.5rem;
-  border: 1px solid var(--color-border);
+  border: 2px solid var(--color-border);
   border-radius: 0.75rem;
 }
 header + section { margin-top: 2rem; }
